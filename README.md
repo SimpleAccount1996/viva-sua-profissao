@@ -27,3 +27,6 @@ Template inicial da disciplina **Administração de Websites** (Curso Técnico e
 
 - **Nunca** use barra `/` no início de links ou imagens (use `css/style.css` e não `/css/style.css`).
 - Nomeie imagens e arquivos sempre em **letras minúsculas, sem espaços e sem acentos** (ex.: `banner-principal.png`).
+
+## Divisão
+- **Lucas:** 
