@@ -5,13 +5,13 @@
    ========================================================= */
 
 :root {
-  --cor-primaria: #1d4ed8;      /* Azul principal (mude para a cor da profissão!) */
-  --cor-primaria-escura: #1e3a8a;
-  --cor-destaque: #0ea5e9;
+  --cor-primaria: #047857;      /* Azul principal (mude para a cor da profissão!) */
+  --cor-primaria-escura: #064e3b;
+  --cor-destaque: #10b981;
   --cor-fundo: #ffffff;
   --cor-fundo-suave: #f1f5f9;
-  --cor-texto: #1e293b;
-  --cor-texto-suave: #475569;
+  --cor-texto: #1c2621;
+  --cor-texto-suave: #475950;
   --cor-borda: #cbd5e1;
 }
 
@@ -58,7 +58,7 @@ body {
 }
 
 .logo span {
-  color: #93c5fd;
+  color: #6ee7b7;
 }
 
 .menu {
@@ -153,7 +153,28 @@ body {
   color: #ffffff;
   border: 2px solid #ffffff;
 }
+.btn-habilidades {
+  background-color: var(--cor-primaria);
+  color: #ffffff;
+  position: relative;
+  left: 27%;
 
+}
+
+.btn-habilidades1 {
+  position: relative;
+  top: 10px
+}
+
+.btn-habilidades2 {
+  position: relative;
+  top: 65px;
+}
+
+.btn-habilidades3 {
+  position: relative;
+  top: 40px;
+}
 /* Cabeçalho das Páginas Internas */
 .cabecalho-pagina {
   background-color: var(--cor-fundo-suave);
@@ -280,7 +301,7 @@ body {
 
 /* Rodapé */
 .rodape {
-  background-color: #0f172a;
+  background-color: #475950;
   color: #cbd5e1;
   text-align: center;
   padding: 24px 0;
@@ -291,4 +312,10 @@ body {
   margin-top: 6px;
   font-size: 0.85rem;
   color: #94a3b8;
+}
+
+/* aleatorio */
+.esp {
+  position: relative;
+  top: 20px;
 }
