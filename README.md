@@ -1,7 +1,5 @@
 # Projeto Viva Sua Profissão
 
-Template inicial da disciplina **Administração de Websites** (Curso Técnico em Desenvolvimento de Sistemas).
-
 ## Estrutura de Pastas
 
 ```text
