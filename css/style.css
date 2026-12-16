@@ -156,9 +156,24 @@ body {
 .btn-habilidades {
   background-color: var(--cor-primaria);
   color: #ffffff;
-  position: relative;
-  left: 27%;
+  
+}
 
+.btn-card {
+  display: flex;
+  justify-content: center;
+  margin-top: 10px;
+}
+
+.btn-card2 {
+  display: flex;
+  justify-content: center;
+  margin-top: 65px;
+}
+.btn-card3 {
+  display: flex;
+  justify-content: center;
+  margin-top: 40px;
 }
 
 .btn-habilidades1 {
